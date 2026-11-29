@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“媒強吹嚉朱連</p>
-      <p class="nom">𥙩𠳒兇險押緣朱陳”</p>
-      <p class="quocngu">Mụ càng xua đuổi cho liền,</p>
-      <p class="quocngu">Lấy lời hung hiểm, ép duyên Châu Trần.</p>
-      <p class="author"><i>(Dòng 2093-2094) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“傷娘𨤵客賒駸</p>
+      <p class="nom">泊抛橋這顛霪岸𩄲”</p>
+      <p class="quocngu">Thương nàng dặm khách xa xăm,</p>
+      <p class="quocngu">Bạc phau cầu giá, đen rầm ngàn mây.</p>
+      <p class="author"><i>(Dòng 911-912) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,19 +25,23 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- _____________________________________________
-/ “The negative way of thinking based on      \
-| constant complaints, strains, and           |
-| objections of discontent steals our energy” |
-|                                             |
-\  -- Sunday Adelaja                          /
- ---------------------------------------------
-  \
-   \       ___
-      oo  // \\
-     (_,\/ \_/ \
-       \ \_/_\_/>
-       /_/   \_\
+ ____________________________________________
+/ “What truly captivated Rachael were her    \
+| eyes—wide, deer-like, yet hauntingly       |
+| sinister green with flecks of gold dancing |
+| in silent mirth.”                          |
+|                                            |
+\  -- Deidre Huesmann                        /
+ --------------------------------------------
+         \
+          \
+               ,.-----__
+            ,:::://///,:::-.
+           /:''/////// ``:::`;/|/
+          /'   ||||||     :://'`\
+        .' ,   ||||||     `/(  e \
+  -===~__-'\__X_`````\_____/~`-._ `.
+              ~~        ~~       `~-'
 ```
 <!-- END_QUOTE -->
 
