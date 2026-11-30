@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“傷娘𨤵客賒駸</p>
-      <p class="nom">泊抛橋這顛霪岸𩄲”</p>
-      <p class="quocngu">Thương nàng dặm khách xa xăm,</p>
-      <p class="quocngu">Bạc phau cầu giá, đen rầm ngàn mây.</p>
-      <p class="author"><i>(Dòng 911-912) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“覺緣󰂅吲殷勤</p>
+      <p class="nom">謝辭脱㐌移蹎𡎝外”</p>
+      <p class="quocngu">Giác Duyên vâng dặn ân cần,</p>
+      <p class="quocngu">Tạ từ thoắt đã dời chân cõi ngoài.</p>
+      <p class="author"><i>(Dòng 2417-2418) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,23 +25,34 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________________
-/ “What truly captivated Rachael were her    \
-| eyes—wide, deer-like, yet hauntingly       |
-| sinister green with flecks of gold dancing |
-| in silent mirth.”                          |
-|                                            |
-\  -- Deidre Huesmann                        /
- --------------------------------------------
-         \
-          \
-               ,.-----__
-            ,:::://///,:::-.
-           /:''/////// ``:::`;/|/
-          /'   ||||||     :://'`\
-        .' ,   ||||||     `/(  e \
-  -===~__-'\__X_`````\_____/~`-._ `.
-              ~~        ~~       `~-'
+ _____________________________________________
+/ “A man and wife should see the best in each \
+| other, should work together, should enjoy   |
+| each other.”                                |
+|                                             |
+\  -- Gena Showalter                          /
+ ---------------------------------------------
+   \
+    \
+
+           _                _
+          / /.           _-//
+         / ///         _-   /
+        //_-//=========     /
+      _///        //_ ||   ./
+    _|                 -__-||
+   |  __              - \   \
+  |  |#-       _-|_           |
+  |            |#|||       _   |  
+ |  _==_                       ||
+- ==|.=.=|_ =                  |
+|  |-|-  ___                  |
+|    --__   _                /
+||     ===                  |
+ |                     _. //
+  ||_         __-   _-  _|
+     \_______/  ___/  _|
+                   --*
 ```
 <!-- END_QUOTE -->
 
