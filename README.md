@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“覺緣󰂅吲殷勤</p>
-      <p class="nom">謝辭脱㐌移蹎𡎝外”</p>
-      <p class="quocngu">Giác Duyên vâng dặn ân cần,</p>
-      <p class="quocngu">Tạ từ thoắt đã dời chân cõi ngoài.</p>
-      <p class="author"><i>(Dòng 2417-2418) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“󰠱爲𡭧義𠸗𡢐</p>
+      <p class="nom">𨕭庵據𪧚香油𣋚𪰹”</p>
+      <p class="quocngu">Nặng vì chút nghĩa xưa sau,</p>
+      <p class="quocngu">Trên am cứ giữ hương dầu hôm mai.</p>
+      <p class="author"><i>(Dòng 3233-3234) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -26,33 +26,50 @@ SVG:
 <!-- START_QUOTE -->
 ```rust
  _____________________________________________
-/ “A man and wife should see the best in each \
-| other, should work together, should enjoy   |
-| each other.”                                |
+/ “Because Christ's life-story tells us about \
+| God and His complete work, let us learn     |
+| the meaning of God's appearance "in the     |
+| flesh" so that we could know Him better (1  |
+| Timothy 3:16).”                             |
 |                                             |
-\  -- Gena Showalter                          /
+\  -- Tim Liwanag                             /
  ---------------------------------------------
-   \
-    \
+      \
+       \
+        \                                     ,
+                                            ,o
+                                            :o
+                   _....._                  `:o
+                 .\'       ``-.                \o
+                /  _      _   \                \o
+               :  /*\    /*\   )                ;o
+               |  \_/    \_/   /                ;o
+               (       U      /                 ;o
+                \  (\_____/) /                  /o
+                 \   \_m_/  (                  /o
+                  \         (                ,o:
+                  )          \,           .o;o\'           ,o\'o\'o.
+                ./          /\o;o,,,,,;o;o;\'\'         _,-o,-\'\'\'-o:o.
+ .             ./o./)        \    \'o\'o\'o\'\'         _,-\'o,o\'         o
+ o           ./o./ /       .o \.              __,-o o,o\'
+ \o.       ,/o /  /o/)     | o o\'-..____,,-o\'o o_o-\'
+ `o:o...-o,o-\' ,o,/ |     \   \'o.o_o_o_o,o--\'\'
+ .,  ``o-o\'  ,.oo/   \'o /\.o`.
+ `o`o-....o\'o,-\'   /o /   \o \.                       ,o..         o
+   ``o-o.o--      /o /      \o.o--..          ,,,o-o\'o.--o:o:o,,..:o
+                 (oo(          `--o.o`o---o\'o\'o,o,-\'\'\'        o\'o\'o
+                  \ o\              ``-o-o\'\'\'\'
+   ,-o;o           \o \
+  /o/               )o )  Carl Pilcher
+ (o(               /o /                |
+  \o\.       ...-o\'o /              \   |
+    \o`o`-o\'o o,o,--\'       ~~~~~~~~\~~|~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ```o--\'\'\'                       \| /
+                                       |/
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                       |
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-           _                _
-          / /.           _-//
-         / ///         _-   /
-        //_-//=========     /
-      _///        //_ ||   ./
-    _|                 -__-||
-   |  __              - \   \
-  |  |#-       _-|_           |
-  |            |#|||       _   |  
- |  _==_                       ||
-- ==|.=.=|_ =                  |
-|  |-|-  ___                  |
-|    --__   _                /
-||     ===                  |
- |                     _. //
-  ||_         __-   _-  _|
-     \_______/  ___/  _|
-                   --*
 ```
 <!-- END_QUOTE -->
 
