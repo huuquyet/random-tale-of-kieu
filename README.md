@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“󰠱爲𡭧義𠸗𡢐</p>
-      <p class="nom">𨕭庵據𪧚香油𣋚𪰹”</p>
-      <p class="quocngu">Nặng vì chút nghĩa xưa sau,</p>
-      <p class="quocngu">Trên am cứ giữ hương dầu hôm mai.</p>
-      <p class="author"><i>(Dòng 3233-3234) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𠰺浪香󰌕𠀧生</p>
+      <p class="nom">𦀊鸞嗔𦀼琴𫅜朱埃”</p>
+      <p class="quocngu">Dạy rằng: "Hương lửa ba sinh,</p>
+      <p class="quocngu">Dây loan xin nối cầm lành cho ai?"</p>
+      <p class="author"><i>(Dòng 2581-2582) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,51 +25,37 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- _____________________________________________
-/ “Because Christ's life-story tells us about \
-| God and His complete work, let us learn     |
-| the meaning of God's appearance "in the     |
-| flesh" so that we could know Him better (1  |
-| Timothy 3:16).”                             |
-|                                             |
-\  -- Tim Liwanag                             /
- ---------------------------------------------
-      \
-       \
-        \                                     ,
-                                            ,o
-                                            :o
-                   _....._                  `:o
-                 .\'       ``-.                \o
-                /  _      _   \                \o
-               :  /*\    /*\   )                ;o
-               |  \_/    \_/   /                ;o
-               (       U      /                 ;o
-                \  (\_____/) /                  /o
-                 \   \_m_/  (                  /o
-                  \         (                ,o:
-                  )          \,           .o;o\'           ,o\'o\'o.
-                ./          /\o;o,,,,,;o;o;\'\'         _,-o,-\'\'\'-o:o.
- .             ./o./)        \    \'o\'o\'o\'\'         _,-\'o,o\'         o
- o           ./o./ /       .o \.              __,-o o,o\'
- \o.       ,/o /  /o/)     | o o\'-..____,,-o\'o o_o-\'
- `o:o...-o,o-\' ,o,/ |     \   \'o.o_o_o_o,o--\'\'
- .,  ``o-o\'  ,.oo/   \'o /\.o`.
- `o`o-....o\'o,-\'   /o /   \o \.                       ,o..         o
-   ``o-o.o--      /o /      \o.o--..          ,,,o-o\'o.--o:o:o,,..:o
-                 (oo(          `--o.o`o---o\'o\'o,o,-\'\'\'        o\'o\'o
-                  \ o\              ``-o-o\'\'\'\'
-   ,-o;o           \o \
-  /o/               )o )  Carl Pilcher
- (o(               /o /                |
-  \o\.       ...-o\'o /              \   |
-    \o`o`-o\'o o,o,--\'       ~~~~~~~~\~~|~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      ```o--\'\'\'                       \| /
-                                       |/
- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-                                       |
- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+ ___________________________________________
+/ “Experience has taught us that material   \
+| wants know no natural bounds, that they   |
+| will expand without end unless we         |
+| consciously restrain them. Capitalism     |
+| rests precisely on this endless expansion |
+| of wants. That is why, for all its        |
+| success, it remains so unloved. It has    |
+| given us wealth beyond measure, but has   |
+| taken away the chief benefit of wealth:   |
+| the consciousness of having enough.”      |
+|                                           |
+\  -- Robert Skidelsky Edward Skidelsky     /
+ -------------------------------------------
+  \
+   \
+    \            ________
+             .:          :｀丶
+           /.:   ｛ :｜､  .: .:＼
+          /   |.: /\.:|ﾉ＼.} .: :.
+         .: .:/\乂  ＼ｨ=ミV.:}.: |
+         |.:\/ ｨ=ﾐ    ﾋソ｝V:|.:｜
+         |.:ﾊ{ ﾋソ '    ''｜:|ヽ｜
+         |.: ﾊ''          ｜:ﾉノ:＼
+        丿.:|人    ⌒ヽ    ｲ::\/ ￣
+    /^^ﾍ  \/Vv:＞=rr::rr＜vV\/
+  ｛   ﾉ    ノ   \/ヌ\／ ＼
+    ＼  ＼,く  }   |:|   V ＼
+      ＼     >ィ   |:|   ｝  ﾉ
+        ＼／  ﾉ    |:|   }-く ＼
+             /      V     \  ＼  ＼ 
 ```
 <!-- END_QUOTE -->
 
