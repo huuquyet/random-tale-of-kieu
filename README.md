@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𠰺浪香󰌕𠀧生</p>
-      <p class="nom">𦀊鸞嗔𦀼琴𫅜朱埃”</p>
-      <p class="quocngu">Dạy rằng: "Hương lửa ba sinh,</p>
-      <p class="quocngu">Dây loan xin nối cầm lành cho ai?"</p>
-      <p class="author"><i>(Dòng 2581-2582) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“曾曾𡗶買平明</p>
+      <p class="nom">香花五供懺生禮常”</p>
+      <p class="quocngu">Tâng tâng trời mới bình minh,</p>
+      <p class="quocngu">Hương hoa ngũ cúng, sắm sanh lễ thường.</p>
+      <p class="author"><i>(Dòng 1917-1918) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -26,36 +26,25 @@ SVG:
 <!-- START_QUOTE -->
 ```rust
  ___________________________________________
-/ “Experience has taught us that material   \
-| wants know no natural bounds, that they   |
-| will expand without end unless we         |
-| consciously restrain them. Capitalism     |
-| rests precisely on this endless expansion |
-| of wants. That is why, for all its        |
-| success, it remains so unloved. It has    |
-| given us wealth beyond measure, but has   |
-| taken away the chief benefit of wealth:   |
-| the consciousness of having enough.”      |
+/ “Your driving desires will determine what \
+| you become.”                              |
 |                                           |
-\  -- Robert Skidelsky Edward Skidelsky     /
+\  -- Debasish Mridha                       /
  -------------------------------------------
   \
    \
-    \            ________
-             .:          :｀丶
-           /.:   ｛ :｜､  .: .:＼
-          /   |.: /\.:|ﾉ＼.} .: :.
-         .: .:/\乂  ＼ｨ=ミV.:}.: |
-         |.:\/ ｨ=ﾐ    ﾋソ｝V:|.:｜
-         |.:ﾊ{ ﾋソ '    ''｜:|ヽ｜
-         |.: ﾊ''          ｜:ﾉノ:＼
-        丿.:|人    ⌒ヽ    ｲ::\/ ￣
-    /^^ﾍ  \/Vv:＞=rr::rr＜vV\/
-  ｛   ﾉ    ノ   \/ヌ\／ ＼
-    ＼  ＼,く  }   |:|   V ＼
-      ＼     >ィ   |:|   ｝  ﾉ
-        ＼／  ﾉ    |:|   }-く ＼
-             /      V     \  ＼  ＼ 
+    \
+             ＿＿＿＿
+       ＜ :: :: :: :: `丶､
+       ／   _, ｨ:ﾊ ､＿: ::＼
+     ∠:: :/ |/|/ \/  \/:: |
+rヘn  /:\/ c=＝.::.＝=っ\/ |  rvへ
+ヽ／＼i:｜   ┌──┐   i::|／＼ノ
+  ＼::|(||   |:::::|    ||)|::／
+    ＼|人|.、|:::::| .ｨ|ﾉ:八／
+      ＼\/\/>|:::::|<\/\/／
+        ＼ :::>TﾇT<::: ／
+          Y : ＼W／ : Y 
 ```
 <!-- END_QUOTE -->
 
