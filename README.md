@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“曾曾𡗶買平明</p>
-      <p class="nom">香花五供懺生禮常”</p>
-      <p class="quocngu">Tâng tâng trời mới bình minh,</p>
-      <p class="quocngu">Hương hoa ngũ cúng, sắm sanh lễ thường.</p>
-      <p class="author"><i>(Dòng 1917-1918) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𡑝𦼔拯𡳒𨁪𨃐</p>
+      <p class="nom">𦹵高欣𡱩柳𤷍𢽼分”</p>
+      <p class="quocngu">Sân rêu chẳng vẽ dấu giày,</p>
+      <p class="quocngu">Cỏ cao hơn thước, liễu gầy vài phân.</p>
+      <p class="author"><i>(Dòng 2233-2234) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,26 +25,22 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ___________________________________________
-/ “Your driving desires will determine what \
-| you become.”                              |
-|                                           |
-\  -- Debasish Mridha                       /
- -------------------------------------------
-  \
+ _____________________________________________
+/ “Listen to them, the children of the night. \
+| What music they make!”                      |
+|                                             |
+\  -- Bram Stoker                             /
+ ---------------------------------------------
    \
     \
-             ＿＿＿＿
-       ＜ :: :: :: :: `丶､
-       ／   _, ｨ:ﾊ ､＿: ::＼
-     ∠:: :/ |/|/ \/  \/:: |
-rヘn  /:\/ c=＝.::.＝=っ\/ |  rvへ
-ヽ／＼i:｜   ┌──┐   i::|／＼ノ
-  ＼::|(||   |:::::|    ||)|::／
-    ＼|人|.、|:::::| .ｨ|ﾉ:八／
-      ＼\/\/>|:::::|<\/\/／
-        ＼ :::>TﾇT<::: ／
-          Y : ＼W／ : Y 
+         ..: ￣￣￣￣: :.
+       ／::  /｜.:/ |.: .:＼
+      ,  /｜/  |./  |.ﾊ.: .:ヽ
+    ./.:ｲ__ノ   ヽ､___∨.: .:.
+   ./: .:≡≡     ≡≡.|.: .:｜
+   /ノ|/} }.      } } |:ﾊ:.:｜
+     .ヽ{,{ -~~~- {,{｜:/ﾉ:从
+      ∨v､＞z-r-x-:r＜/ﾚﾚへ 
 ```
 <!-- END_QUOTE -->
 
