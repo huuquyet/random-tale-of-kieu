@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𡑝𦼔拯𡳒𨁪𨃐</p>
-      <p class="nom">𦹵高欣𡱩柳𤷍𢽼分”</p>
-      <p class="quocngu">Sân rêu chẳng vẽ dấu giày,</p>
-      <p class="quocngu">Cỏ cao hơn thước, liễu gầy vài phân.</p>
-      <p class="author"><i>(Dòng 2233-2234) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“尼尼事㐌果然</p>
+      <p class="nom">催㐌刼𤯩𫯳綿𠫾耒”</p>
+      <p class="quocngu">"Này này sự đã quả nhiên,</p>
+      <p class="quocngu">Thôi đà cướp sống chồng min đi rồi!"</p>
+      <p class="author"><i>(Dòng 963-964) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,22 +25,35 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- _____________________________________________
-/ “Listen to them, the children of the night. \
-| What music they make!”                      |
-|                                             |
-\  -- Bram Stoker                             /
- ---------------------------------------------
-   \
+ ____________________________________________
+/ “There is no difference between the person \
+| living in ignorance and the person living  |
+| in darkness.”                              |
+|                                            |
+\  -- Sunday Adelaja                         /
+ --------------------------------------------
     \
-         ..: ￣￣￣￣: :.
-       ／::  /｜.:/ |.: .:＼
-      ,  /｜/  |./  |.ﾊ.: .:ヽ
-    ./.:ｲ__ノ   ヽ､___∨.: .:.
-   ./: .:≡≡     ≡≡.|.: .:｜
-   /ノ|/} }.      } } |:ﾊ:.:｜
-     .ヽ{,{ -~~~- {,{｜:/ﾉ:从
-      ∨v､＞z-r-x-:r＜/ﾚﾚへ 
+     \
+           .-;+$XHHHHHHX$+;-.
+        ,;X@@X%/;=----=:/%X@@X/,
+      =$@@%=.              .=+H@X:
+    -XMX:                      =XMX=
+   /@@:                          =H@+
+  %@X,                            .$@$
+ +@X.                               $@%
+-@@,                                .@@=
+%@%                                  +@$
+H@:                                  :@H
+H@:         :HHHHHHHHHHHHHHHHHHX,    =@H
+%@%         ;@M@@@@@@@@@@@@@@@@@H-   +@$
+=@@,        :@@@@@@@@@@@@@@@@@@@@@= .@@:
+ +@X        :@@@@@@@@@@@@@@@M@@@@@@:%@%
+  $@$,      ;@@@@@@@@@@@@@@@@@M@@@@@@$.
+   +@@HHHHHHH@@@@@@@@@@@@@@@@@@@@@@@+
+    =X@@@@@@@@@@@@@@@@@@@@@@@@@@@@X=
+      :$@@@@@@@@@@@@@@@@@@@M@@@@$:
+        ,;$@@@@@@@@@@@@@@@@@@X/-
+           .-;+$XXHHHHHX$+;-.
 ```
 <!-- END_QUOTE -->
 
