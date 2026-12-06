@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“尼尼事㐌果然</p>
-      <p class="nom">催㐌刼𤯩𫯳綿𠫾耒”</p>
-      <p class="quocngu">"Này này sự đã quả nhiên,</p>
-      <p class="quocngu">Thôi đà cướp sống chồng min đi rồi!"</p>
-      <p class="author"><i>(Dòng 963-964) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“沫台湥渃梗楊</p>
+      <p class="nom">𤏣𢚸洒𤎕每塘塵緣”</p>
+      <p class="quocngu">Cho hay giọt nước cành dương,</p>
+      <p class="quocngu">Tỏ lòng tưới tắt mọi đường trần duyên.</p>
+      <p class="author"><i>(Dòng 1931-1932) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,35 +25,29 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________________
-/ “There is no difference between the person \
-| living in ignorance and the person living  |
-| in darkness.”                              |
-|                                            |
-\  -- Sunday Adelaja                         /
- --------------------------------------------
+ ___________________________________
+/ “Today's zealots are mostly those \
+| pretending to be anti-religious.” |
+|                                   |
+\  -- Criss Jami                    /
+ -----------------------------------
+   \
     \
-     \
-           .-;+$XHHHHHHX$+;-.
-        ,;X@@X%/;=----=:/%X@@X/,
-      =$@@%=.              .=+H@X:
-    -XMX:                      =XMX=
-   /@@:                          =H@+
-  %@X,                            .$@$
- +@X.                               $@%
--@@,                                .@@=
-%@%                                  +@$
-H@:                                  :@H
-H@:         :HHHHHHHHHHHHHHHHHHX,    =@H
-%@%         ;@M@@@@@@@@@@@@@@@@@H-   +@$
-=@@,        :@@@@@@@@@@@@@@@@@@@@@= .@@:
- +@X        :@@@@@@@@@@@@@@@M@@@@@@:%@%
-  $@$,      ;@@@@@@@@@@@@@@@@@M@@@@@@$.
-   +@@HHHHHHH@@@@@@@@@@@@@@@@@@@@@@@+
-    =X@@@@@@@@@@@@@@@@@@@@@@@@@@@@X=
-      :$@@@@@@@@@@@@@@@@@@@M@@@@$:
-        ,;$@@@@@@@@@@@@@@@@@@X/-
-           .-;+$XXHHHHHX$+;-.
+         _____
+       .\'/L|__`.
+      / =[_]O|` \
+      |\"+_____\":|
+    __:='|____`-:__
+   ||[] ||====| []||
+   ||[] | |=| | []||
+   |:||_|=|U| |_||:|
+   |:|||]_=_ =[_||:| LS
+   | |||] [_][]C|| |
+   | ||-\'\"\"\"\"\"`-|| |
+   /|\\_\_|_|_/_//|\
+  |___|   /|\   |___|
+  `---\'  |___|  `---\'
+         `---'
 ```
 <!-- END_QUOTE -->
 
