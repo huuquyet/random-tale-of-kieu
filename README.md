@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“沫台湥渃梗楊</p>
-      <p class="nom">𤏣𢚸洒𤎕每塘塵緣”</p>
-      <p class="quocngu">Cho hay giọt nước cành dương,</p>
-      <p class="quocngu">Tỏ lòng tưới tắt mọi đường trần duyên.</p>
-      <p class="author"><i>(Dòng 1931-1932) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“别身典𨀈落𩔗</p>
+      <p class="nom">蕊桃㐌𢯏朱𠊚情鍾”</p>
+      <p class="quocngu">Biết thân đến bước lạc loài,</p>
+      <p class="quocngu">Nhị đào đã bẻ cho người tình chung.</p>
+      <p class="author"><i>(Dòng 791-792) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,29 +25,26 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ___________________________________
-/ “Today's zealots are mostly those \
-| pretending to be anti-religious.” |
-|                                   |
-\  -- Criss Jami                    /
- -----------------------------------
-   \
-    \
-         _____
-       .\'/L|__`.
-      / =[_]O|` \
-      |\"+_____\":|
-    __:='|____`-:__
-   ||[] ||====| []||
-   ||[] | |=| | []||
-   |:||_|=|U| |_||:|
-   |:|||]_=_ =[_||:| LS
-   | |||] [_][]C|| |
-   | ||-\'\"\"\"\"\"`-|| |
-   /|\\_\_|_|_/_//|\
-  |___|   /|\   |___|
-  `---\'  |___|  `---\'
-         `---'
+ __________________________________________
+/ “For all of us, love can be the natural  \
+| state of our own being; naturally at     |
+| peace, naturally connected, because this |
+| becomes the reflection of who we simply  |
+| are.”                                    |
+|                                          |
+\  -- Sharon Salzberg                      /
+ ------------------------------------------
+     \
+      \
+                   [\
+              .----' `-----.
+             //^^^^;;^^^^^^`\
+     _______//_____||_____()_\________
+    /826    :      : ___              `\
+   |>   ____;      ;  |/\><|   ____   _<)
+  {____/    \_________________/    \____}
+       \ '' /                 \ '' /
+ jgs    '--'                   '--'
 ```
 <!-- END_QUOTE -->
 
