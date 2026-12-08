@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“别身典𨀈落𩔗</p>
-      <p class="nom">蕊桃㐌𢯏朱𠊚情鍾”</p>
-      <p class="quocngu">Biết thân đến bước lạc loài,</p>
-      <p class="quocngu">Nhị đào đã bẻ cho người tình chung.</p>
-      <p class="author"><i>(Dòng 791-792) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𡞕𫯳𡃹酢𡃹酬</p>
+      <p class="nom">󰈫娘𨅸𨁷持壼𠄩尼”</p>
+      <p class="quocngu">Vợ chồng chén tạc chén thù,</p>
+      <p class="quocngu">Bắt nàng đứng chực trì hồ hai nơi.</p>
+      <p class="author"><i>(Dòng 1835-1836) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,26 +25,32 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- __________________________________________
-/ “For all of us, love can be the natural  \
-| state of our own being; naturally at     |
-| peace, naturally connected, because this |
-| becomes the reflection of who we simply  |
-| are.”                                    |
-|                                          |
-\  -- Sharon Salzberg                      /
- ------------------------------------------
-     \
-      \
-                   [\
-              .----' `-----.
-             //^^^^;;^^^^^^`\
-     _______//_____||_____()_\________
-    /826    :      : ___              `\
-   |>   ____;      ;  |/\><|   ____   _<)
-  {____/    \_________________/    \____}
-       \ '' /                 \ '' /
- jgs    '--'                   '--'
+ ____________________________________________
+/ “all i want it's a pièce of your heart not \
+| all of it”                                 |
+|                                            |
+\  -- Marty                                  /
+ --------------------------------------------
+           \
+            \
+                           _.. .:-―-:. .._
+                      .: .: .: .: .: .: .: .: .: 
+                   ／ .: .: .: .: .: .: .: .: .: .＼
+                 ,'         ,!    ∧           : .: ヽ
+                /, .:: :｜./ |.:./ヽ.:iﾍ.: .: .: .: ::.
+               ,''|.:: .人/--|':/  ヽ:| ､＿.: : .: .::|
+                  |.:: ｲ  ,,=､ﾚ        ゞ=ﾐ､.:|..: .: :|
+                  |.:: ｜{{    }}     {{    }}八.: .: :|
+                 /.: : /  ゛= "        ゛= "    ;.:r ､:|
+                /,.ｲ.:〈                     ,, //' ｝:|
+               '  ヽ:: ゝ、        ｰ--┐       //  ノ::.
+                    ヾ::.､＞ .    ヽ _ﾉ    ..  ＜¨ｨ.:}~＼
+                      `゜ヾ/｀>了、.    v 〔:／|:/  レ'
+                        _ . -/: ,K:::>､/: :ﾄ._
+                       |: :く_.:|/:〈 /: :}: /~ヽ
+              r「「「ｈ,>:|: <: |'::ｿ::<¨.:n｢「「!､
+              ゝ＿_ﾉ /: : |::ヽ |::/: ／: :.ﾍ＿_ノ｝
+               | ￣ |,': :/: : ヽ:' ／ : :.:| ￣ |:}
 ```
 <!-- END_QUOTE -->
 
