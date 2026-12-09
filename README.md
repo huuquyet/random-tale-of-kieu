@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𡞕𫯳𡃹酢𡃹酬</p>
-      <p class="nom">󰈫娘𨅸𨁷持壼𠄩尼”</p>
-      <p class="quocngu">Vợ chồng chén tạc chén thù,</p>
-      <p class="quocngu">Bắt nàng đứng chực trì hồ hai nơi.</p>
-      <p class="author"><i>(Dòng 1835-1836) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“詫之身分碎隊</p>
+      <p class="nom">唒浪󰢇𤽸圭𠊚管包”</p>
+      <p class="quocngu">Sá chi thân phận tôi đòi,</p>
+      <p class="quocngu">Dẫu rằng xương trắng quê người quản bao!"</p>
+      <p class="author"><i>(Dòng 775-776) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -26,31 +26,22 @@ SVG:
 <!-- START_QUOTE -->
 ```rust
  ____________________________________________
-/ “all i want it's a pièce of your heart not \
-| all of it”                                 |
+/ “You cannot pray for someone and hate them \
+| at the same time. Even if you are asking   |
+| God to restrain their evil actions,you     |
+| should also be praying that He will change |
+| their hearts. Only eternity will reveal    |
+| the impact of our prayers for others.”     |
 |                                            |
-\  -- Marty                                  /
+\  -- Billy Graham                           /
  --------------------------------------------
-           \
-            \
-                           _.. .:-―-:. .._
-                      .: .: .: .: .: .: .: .: .: 
-                   ／ .: .: .: .: .: .: .: .: .: .＼
-                 ,'         ,!    ∧           : .: ヽ
-                /, .:: :｜./ |.:./ヽ.:iﾍ.: .: .: .: ::.
-               ,''|.:: .人/--|':/  ヽ:| ､＿.: : .: .::|
-                  |.:: ｲ  ,,=､ﾚ        ゞ=ﾐ､.:|..: .: :|
-                  |.:: ｜{{    }}     {{    }}八.: .: :|
-                 /.: : /  ゛= "        ゛= "    ;.:r ､:|
-                /,.ｲ.:〈                     ,, //' ｝:|
-               '  ヽ:: ゝ、        ｰ--┐       //  ノ::.
-                    ヾ::.､＞ .    ヽ _ﾉ    ..  ＜¨ｨ.:}~＼
-                      `゜ヾ/｀>了、.    v 〔:／|:/  レ'
-                        _ . -/: ,K:::>､/: :ﾄ._
-                       |: :く_.:|/:〈 /: :}: /~ヽ
-              r「「「ｈ,>:|: <: |'::ｿ::<¨.:n｢「「!､
-              ゝ＿_ﾉ /: : |::ヽ |::/: ／: :.ﾍ＿_ノ｝
-               | ￣ |,': :/: : ヽ:' ／ : :.:| ￣ |:}
+  \
+   \
+
+    [-]   |\_/|
+    (+)=C |o o|__
+    | |   --*--__\
+    OOO   C_C_(___)
 ```
 <!-- END_QUOTE -->
 
