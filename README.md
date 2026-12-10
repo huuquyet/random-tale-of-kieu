@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“詫之身分碎隊</p>
-      <p class="nom">唒浪󰢇𤽸圭𠊚管包”</p>
-      <p class="quocngu">Sá chi thân phận tôi đòi,</p>
-      <p class="quocngu">Dẫu rằng xương trắng quê người quản bao!"</p>
-      <p class="author"><i>(Dòng 775-776) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“恨綠𢣃分排排</p>
+      <p class="nom">擒刀娘㐌算排捐生”</p>
+      <p class="quocngu">Giận duyên tủi phận bời bời,</p>
+      <p class="quocngu">Cầm dao nàng đã toan bài quyên sinh.</p>
+      <p class="author"><i>(Dòng 857-858) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,23 +25,17 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________________
-/ “You cannot pray for someone and hate them \
-| at the same time. Even if you are asking   |
-| God to restrain their evil actions,you     |
-| should also be praying that He will change |
-| their hearts. Only eternity will reveal    |
-| the impact of our prayers for others.”     |
-|                                            |
-\  -- Billy Graham                           /
- --------------------------------------------
+ ________________________________________
+/ “Play is the only way the highest      \
+| intelligence of humankind can unfold.” |
+|                                        |
+\  -- Joseph Chilton Pearce              /
+ ----------------------------------------
   \
-   \
-
-    [-]   |\_/|
-    (+)=C |o o|__
-    | |   --*--__\
-    OOO   C_C_(___)
+   \   \
+        \ /\
+        ( )
+      .( o ).
 ```
 <!-- END_QUOTE -->
 
