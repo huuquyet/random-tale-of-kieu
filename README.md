@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“恨綠𢣃分排排</p>
-      <p class="nom">擒刀娘㐌算排捐生”</p>
-      <p class="quocngu">Giận duyên tủi phận bời bời,</p>
-      <p class="quocngu">Cầm dao nàng đã toan bài quyên sinh.</p>
-      <p class="author"><i>(Dòng 857-858) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𢚵之拯𪧚𥙩𪤍</p>
+      <p class="nom">卒之麻啅㗂慳𠓨命”</p>
+      <p class="quocngu">Dại chi chẳng giữ lấy nền,</p>
+      <p class="quocngu">Tốt chi mà rước tiếng ghen vào mình?</p>
+      <p class="author"><i>(Dòng 1541-1542) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,17 +25,47 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ________________________________________
-/ “Play is the only way the highest      \
-| intelligence of humankind can unfold.” |
-|                                        |
-\  -- Joseph Chilton Pearce              /
- ----------------------------------------
-  \
-   \   \
-        \ /\
-        ( )
-      .( o ).
+ ____________________________________________
+/ “And then to Leo’s surprise, Catherine     \
+| smiled at him. A sweet, natural, brilliant |
+| smile, the first she had ever given him.   |
+| Leo felt his chest tighten, and he went    |
+| hot all over, as if some euphoric drug had |
+| gone straight to his nervous system.It     |
+| felt like … happiness.He remembered        |
+| happiness from a long time ago. He didn’t  |
+| want to feel it. And yet the giddy warmth  |
+| kept washing over him for no reason        |
+| whatsoever.“Thank you,” Catherine said,    |
+| the smile still hovering on her lips.      |
+| “That is kind of you, my lord. But I will  |
+| never dance with you.”Which, of course,    |
+| made it the goal of Leo’s life.”           |
+|                                            |
+\  -- Lisa Kleypas                           /
+ --------------------------------------------
+                                    \
+                                     \
+                                                         ____                   
+                                               [(=]|[==/   @  \     
+                                                      |--------|                
+     *                                     *  .       ==========                
+.  / *    .                         *   .* . * /.     ==========                
+ / /  .                      *   .    *  \. * /      ||||||||||||               
+ =-=-=-=-=-=-----==-=--=-=--=-=-=-=---=--= -. %%%%%%[-- ||||||||||              
+  \  \ .                             *  (===========[  /=========]              
+.  \   *  *                          .    /  * \   |==============]             
+         *                        *      *         C @ @ @ @ @ @ |D             
+        *  *                          .           /              |              
+                                         .       C  @ @ @  @ @  @ |D            
+          *                          *          /                 |             
+                                               C  @  @  @  @  @  @ |D           
+                                              /                    |            
+                                             C  @   @   @   @  @  @ |D          
+                                            /                       |           
+                                           |@@@@@@@@@@@@@@@@@@@@@@@@@|          
+                                            -------------------------           
+Modified from howard1@vax.oxford.ac.uk
 ```
 <!-- END_QUOTE -->
 
