@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𨷯𠊚苔墮𡮍身</p>
-      <p class="nom">𣌋𡅧𪡇䏾𣌉殷恨𢚸”</p>
-      <p class="quocngu">Cửa người đày đoạ chút thân,</p>
-      <p class="quocngu">Sớm năn nỉ bóng, khuya ân hận lòng.</p>
-      <p class="author"><i>(Dòng 1783-1784) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“碑𣇞事㐌萬全</p>
+      <p class="nom">默𢚸擬𥙩悶嗔皮󰅹”</p>
+      <p class="quocngu">Bây giờ sự đã vạn tuyền,</p>
+      <p class="quocngu">Mặc lòng nghĩ lấy, muốn xin bề nào?"</p>
+      <p class="author"><i>(Dòng 2545-2546) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,35 +25,32 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- __________________________________________
-/ “Having insurance doesn't guarantee good \
-| health outcomes, but it is a critical    |
-| factor.”                                 |
-|                                          |
-\  -- Irwin Redlener                       /
- ------------------------------------------
-    \
-     \
-            .+
-             /M;
-              H#@:              ;,
-              -###H-          -@/
-               %####$.  -;  .%#X
-                M#####+;#H :M#M.
-..          .+/;%#########X###-
- -/%H%+;-,    +##############/
-    .:$M###MH$%+############X  ,--=;-
-        -/H#####################H+=.
-           .+#################X.
-         =%M####################H;.
-            /@###############+;;/%%;,
-         -%###################$.
-       ;H######################M=
-    ,%#####MH$%;+#####M###-/@####%
-  :$H%+;=-      -####X.,H#   -+M##@-
- .              ,###;    ;      =$##+
-                .#H,               :XH,
-                 +                   .;-
+ ____________________________________________
+/ “As I lay in bed trying to figure out the  \
+| tangle I had gotten myself into, I         |
+| realised temptation struck human beings in |
+| different forms. In the form of chocolates |
+| for children, drugs for young adults,      |
+| bribe money for people in influential      |
+| positions, and sometimes in the form of    |
+| lust –like the kind I had been struck      |
+| with. Human beings succumbed to this       |
+| temptation despite knowing too well that   |
+| they would suffer the consequences days,   |
+| weeks, months or even years later.”        |
+|                                            |
+\  -- Jagdish Joghee                         /
+ --------------------------------------------
+  \            .    .     .   
+   \      .  . .     `  ,     
+    \    .; .  : .' :  :  : . 
+     \   i..`: i` i.i.,i  i . 
+      \   `,--.|i |i|ii|ii|i: 
+           UooU\.'@@@@@@`.||' 
+           \__/(@@@@@@@@@@)'  
+                (@@@@@@@@)    
+                `YY~~~~YY'    
+                 ||    ||     
 ```
 <!-- END_QUOTE -->
 
