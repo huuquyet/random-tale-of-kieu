@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“碑𣇞事㐌萬全</p>
-      <p class="nom">默𢚸擬𥙩悶嗔皮󰅹”</p>
-      <p class="quocngu">Bây giờ sự đã vạn tuyền,</p>
-      <p class="quocngu">Mặc lòng nghĩ lấy, muốn xin bề nào?"</p>
-      <p class="author"><i>(Dòng 2545-2546) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“丁寧𥕄淚劄踈</p>
+      <p class="nom">割𠊚尋󰢹迻詞𠴍㖇”</p>
+      <p class="quocngu">Đinh ninh mài lệ chép thơ,</p>
+      <p class="quocngu">Cắt người tìm tõi, đưa tờ nhắn nhe.</p>
+      <p class="author"><i>(Dòng 2825-2826) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -26,31 +26,23 @@ SVG:
 <!-- START_QUOTE -->
 ```rust
  ____________________________________________
-/ “As I lay in bed trying to figure out the  \
-| tangle I had gotten myself into, I         |
-| realised temptation struck human beings in |
-| different forms. In the form of chocolates |
-| for children, drugs for young adults,      |
-| bribe money for people in influential      |
-| positions, and sometimes in the form of    |
-| lust –like the kind I had been struck      |
-| with. Human beings succumbed to this       |
-| temptation despite knowing too well that   |
-| they would suffer the consequences days,   |
-| weeks, months or even years later.”        |
+/ “I think that ultimately your age is       \
+| determined by your attitude. It's not the  |
+| number it's not how many wrinkles you have |
+| on your face. It's the energy that you     |
+| project.”                                  |
 |                                            |
-\  -- Jagdish Joghee                         /
+\  -- Christie Brinkley                      /
  --------------------------------------------
-  \            .    .     .   
-   \      .  . .     `  ,     
-    \    .; .  : .' :  :  : . 
-     \   i..`: i` i.i.,i  i . 
-      \   `,--.|i |i|ii|ii|i: 
-           UooU\.'@@@@@@`.||' 
-           \__/(@@@@@@@@@@)'  
-                (@@@@@@@@)    
-                `YY~~~~YY'    
-                 ||    ||     
+ \
+  \
+
+   WWWWWW
+    |  |
+    |  |
+    |__|
+   /____\
+  (______)
 ```
 <!-- END_QUOTE -->
 
