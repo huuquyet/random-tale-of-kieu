@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“丁寧𥕄淚劄踈</p>
-      <p class="nom">割𠊚尋󰢹迻詞𠴍㖇”</p>
-      <p class="quocngu">Đinh ninh mài lệ chép thơ,</p>
-      <p class="quocngu">Cắt người tìm tõi, đưa tờ nhắn nhe.</p>
-      <p class="author"><i>(Dòng 2825-2826) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𣈕𡢐於拯如𠳒</p>
+      <p class="nom">𨕭頭固䏾󰘚𡗶𤎜𤐝”</p>
+      <p class="quocngu">Mai sau ở chẳng như lời,</p>
+      <p class="quocngu">Trên đầu có bóng mặt trời rạng soi."</p>
+      <p class="author"><i>(Dòng 1029-1030) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,24 +25,37 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________________
-/ “I think that ultimately your age is       \
-| determined by your attitude. It's not the  |
-| number it's not how many wrinkles you have |
-| on your face. It's the energy that you     |
-| project.”                                  |
-|                                            |
-\  -- Christie Brinkley                      /
- --------------------------------------------
- \
-  \
-
-   WWWWWW
-    |  |
-    |  |
-    |__|
-   /____\
-  (______)
+ __________________________________________
+/ “We die, you die. You die, we survive. I \
+| think there’s a pecking order in that,   |
+| don’t you?”                              |
+|                                          |
+\  -- Lindsay J. Pryor                     /
+ ------------------------------------------
+       \
+        \
+         \
+                 .:-────-:.  .
+             .: .: .: .: .: .: .: :.
+          ／.: .: .: .: .: .: .: .:  ＼
+         .: .:          /:  |        :.
+        .: .: : :  |.:./ |.: ハ.:.|::|.: :＼
+       /.: .: .: .:|.:/ u|.:/ u ､:|::|.:｜―`
+      /.: .: .:|:,|.＼._ｨ.:/ ､_／｜∨,::|
+     /.: .: .: |:/ィ≠ミ |/  ィ=ミ､ ∨::｜
+    /..: ,--|:｜  {んi:i}     ri:i}} ﾊ::|
+   /.ノ.:/へ|:|.   ∨:タ...::.ヾ:タ  .:.:､
+   ／:: :ﾊ (|:| u ''       '    ''  {:|ヽ:＼
+     {: :＼_|:| ｕ   __          u ﾉ:｜
+     ∨ﾊ:ﾊ:ヽ.|､   （- `ｰｧ      ..ｲ::/ﾉ
+       ,:＜:￣/|､＞:._￣..:-=≦::ﾊ:／
+      /: ヽ::/:| ＼_ィ .ハ＞:、
+     」: : :く:｜／{;;}∨: }::ﾊ
+    /:＼ : }/￣`Yヽ:∥:／: /:「Y二ヽ
+   / : : : /  ￣}-':/::〉: }:/Y{─ }
+  /: : : :/  .二ﾌ::/::/: : ﾘ::ﾊ{-- ﾉ
+./へ──‐ﾊ  ,-ｲ :/::/ : :ﾑ:-{､_エノ
+{: : : :.ヽ>イ:|:/::ノ: :/ : {{ ／ﾉ 
 ```
 <!-- END_QUOTE -->
 
