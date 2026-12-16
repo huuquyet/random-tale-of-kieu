@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𣈕𡢐於拯如𠳒</p>
-      <p class="nom">𨕭頭固䏾󰘚𡗶𤎜𤐝”</p>
-      <p class="quocngu">Mai sau ở chẳng như lời,</p>
-      <p class="quocngu">Trên đầu có bóng mặt trời rạng soi."</p>
-      <p class="author"><i>(Dòng 1029-1030) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𤴬𢚸死别生離</p>
+      <p class="nom">身群拯惜惜之典綠”</p>
+      <p class="quocngu">Đau lòng tử biệt sinh ly,</p>
+      <p class="quocngu">Thân còn chẳng tiếc, tiếc gì đến duyên!</p>
+      <p class="author"><i>(Dòng 617-618) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,37 +25,23 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- __________________________________________
-/ “We die, you die. You die, we survive. I \
-| think there’s a pecking order in that,   |
-| don’t you?”                              |
-|                                          |
-\  -- Lindsay J. Pryor                     /
- ------------------------------------------
-       \
-        \
-         \
-                 .:-────-:.  .
-             .: .: .: .: .: .: .: :.
-          ／.: .: .: .: .: .: .: .:  ＼
-         .: .:          /:  |        :.
-        .: .: : :  |.:./ |.: ハ.:.|::|.: :＼
-       /.: .: .: .:|.:/ u|.:/ u ､:|::|.:｜―`
-      /.: .: .:|:,|.＼._ｨ.:/ ､_／｜∨,::|
-     /.: .: .: |:/ィ≠ミ |/  ィ=ミ､ ∨::｜
-    /..: ,--|:｜  {んi:i}     ri:i}} ﾊ::|
-   /.ノ.:/へ|:|.   ∨:タ...::.ヾ:タ  .:.:､
-   ／:: :ﾊ (|:| u ''       '    ''  {:|ヽ:＼
-     {: :＼_|:| ｕ   __          u ﾉ:｜
-     ∨ﾊ:ﾊ:ヽ.|､   （- `ｰｧ      ..ｲ::/ﾉ
-       ,:＜:￣/|､＞:._￣..:-=≦::ﾊ:／
-      /: ヽ::/:| ＼_ィ .ハ＞:、
-     」: : :く:｜／{;;}∨: }::ﾊ
-    /:＼ : }/￣`Yヽ:∥:／: /:「Y二ヽ
-   / : : : /  ￣}-':/::〉: }:/Y{─ }
-  /: : : :/  .二ﾌ::/::/: : ﾘ::ﾊ{-- ﾉ
-./へ──‐ﾊ  ,-ｲ :/::/ : :ﾑ:-{､_エノ
-{: : : :.ヽ>イ:|:/::ノ: :/ : {{ ／ﾉ 
+ ___________________________________________
+/ “Any time you end a relationship, and     \
+| everyone has ended plenty in their life,  |
+| it's always a tough thing and hard to get |
+| over.”                                    |
+|                                           |
+\  -- Adam Brody                            /
+ -------------------------------------------
+ \
+  \
+
+   WWWWWW
+    |  |
+    |  |
+    |__|
+   /____\
+  (______)
 ```
 <!-- END_QUOTE -->
 
