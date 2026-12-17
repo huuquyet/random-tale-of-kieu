@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𤴬𢚸死别生離</p>
-      <p class="nom">身群拯惜惜之典綠”</p>
-      <p class="quocngu">Đau lòng tử biệt sinh ly,</p>
-      <p class="quocngu">Thân còn chẳng tiếc, tiếc gì đến duyên!</p>
-      <p class="author"><i>(Dòng 617-618) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“役娘報復𣃣耒</p>
+      <p class="nom">覺緣倍㐌𠳚𠳒辭歸”</p>
+      <p class="quocngu">Việc nàng báo phục vừa rồi,</p>
+      <p class="quocngu">Giác Duyên vội đã gởi lời từ quy.</p>
+      <p class="author"><i>(Dòng 2397-2398) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,23 +25,28 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ___________________________________________
-/ “Any time you end a relationship, and     \
-| everyone has ended plenty in their life,  |
-| it's always a tough thing and hard to get |
-| over.”                                    |
-|                                           |
-\  -- Adam Brody                            /
- -------------------------------------------
- \
-  \
+ ______________________________________
+/ “Living simply makes loving simple.” \
+|                                      |
+\  -- bell hooks                       /
+ --------------------------------------
+       \
+        \
 
-   WWWWWW
-    |  |
-    |  |
-    |__|
-   /____\
-  (______)
++      o     +              o   
+    +             o     +       +
+o          +
+    o  +           +        +
++        o     o       +        o
+-_-_-_-_-_-_-_,------,      o 
+_-_-_-_-_-_-_-|   /\_/\  
+-_-_-_-_-_-_-~|__( ^ .^)  +     +  
+_-_-_-_-_-_-_-''  ''      
++      o         o   +       o
+    +         +
+o        o         o      o     +
+    o           +
++      +     o        o      +    
 ```
 <!-- END_QUOTE -->
 
