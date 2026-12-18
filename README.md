@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“役娘報復𣃣耒</p>
-      <p class="nom">覺緣倍㐌𠳚𠳒辭歸”</p>
-      <p class="quocngu">Việc nàng báo phục vừa rồi,</p>
-      <p class="quocngu">Giác Duyên vội đã gởi lời từ quy.</p>
-      <p class="author"><i>(Dòng 2397-2398) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“哭嘆坤掣事情</p>
+      <p class="nom">窖無緣閉羅命貝些”</p>
+      <p class="quocngu">Khóc than khôn xiết sự tình,</p>
+      <p class="quocngu">Khéo vô duyên bấy là mình với ta.</p>
+      <p class="author"><i>(Dòng 73-74) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,28 +25,27 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ______________________________________
-/ “Living simply makes loving simple.” \
-|                                      |
-\  -- bell hooks                       /
- --------------------------------------
-       \
-        \
+ __________________________________________
+/ “Everyone has their own insecurities,    \
+| regardless of how you look or how people |
+| perceive you, but sometimes people give  |
+| their insecurities too much power.       |
+| Defining beauty is simply a matter of    |
+| opinion. For me, real beauty has very    |
+| little to do with the structure of       |
+| someone's face or body.”                 |
+|                                          |
+\  -- Devon Aoki                           /
+ ------------------------------------------
+ \
+  \
 
-+      o     +              o   
-    +             o     +       +
-o          +
-    o  +           +        +
-+        o     o       +        o
--_-_-_-_-_-_-_,------,      o 
-_-_-_-_-_-_-_-|   /\_/\  
--_-_-_-_-_-_-~|__( ^ .^)  +     +  
-_-_-_-_-_-_-_-''  ''      
-+      o         o   +       o
-    +         +
-o        o         o      o     +
-    o           +
-+      +     o        o      +    
+   WWWWWW
+    |  |
+    |  |
+    |__|
+   /____\
+  (______)
 ```
 <!-- END_QUOTE -->
 
