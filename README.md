@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“哭嘆坤掣事情</p>
-      <p class="nom">窖無緣閉羅命貝些”</p>
-      <p class="quocngu">Khóc than khôn xiết sự tình,</p>
-      <p class="quocngu">Khéo vô duyên bấy là mình với ta.</p>
-      <p class="author"><i>(Dòng 73-74) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“舌羅才子佳人</p>
+      <p class="nom">朱陳吏固朱陳󰅹欣”</p>
+      <p class="quocngu">Thiệt là tài tử giai nhân,</p>
+      <p class="quocngu">Châu Trần lại có Châu Trần nào hơn!</p>
+      <p class="author"><i>(Dòng 1457-1458) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -26,26 +26,29 @@ SVG:
 <!-- START_QUOTE -->
 ```rust
  __________________________________________
-/ “Everyone has their own insecurities,    \
-| regardless of how you look or how people |
-| perceive you, but sometimes people give  |
-| their insecurities too much power.       |
-| Defining beauty is simply a matter of    |
-| opinion. For me, real beauty has very    |
-| little to do with the structure of       |
-| someone's face or body.”                 |
+/ “Difficult situations create exploitable \
+| opportunities for those strong enough to |
+| persevere.”                              |
 |                                          |
-\  -- Devon Aoki                           /
+\  -- Chad Bowen                           /
  ------------------------------------------
- \
   \
-
-   WWWWWW
-    |  |
-    |  |
-    |__|
-   /____\
-  (______)
+   \
+    \            ________
+             .:          :｀丶
+           /.:   ｛ :｜､  .: .:＼
+          /   |.: /\.:|ﾉ＼.} .: :.
+         .: .:/\乂  ＼ｨ=ミV.:}.: |
+         |.:\/ ｨ=ﾐ    ﾋソ｝V:|.:｜
+         |.:ﾊ{ ﾋソ '    ''｜:|ヽ｜
+         |.: ﾊ''          ｜:ﾉノ:＼
+        丿.:|人    ⌒ヽ    ｲ::\/ ￣
+    /^^ﾍ  \/Vv:＞=rr::rr＜vV\/
+  ｛   ﾉ    ノ   \/ヌ\／ ＼
+    ＼  ＼,く  }   |:|   V ＼
+      ＼     >ィ   |:|   ｝  ﾉ
+        ＼／  ﾉ    |:|   }-く ＼
+             /      V     \  ＼  ＼ 
 ```
 <!-- END_QUOTE -->
 
