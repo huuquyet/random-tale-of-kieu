@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“舌羅才子佳人</p>
-      <p class="nom">朱陳吏固朱陳󰅹欣”</p>
-      <p class="quocngu">Thiệt là tài tử giai nhân,</p>
-      <p class="quocngu">Châu Trần lại có Châu Trần nào hơn!</p>
-      <p class="author"><i>(Dòng 1457-1458) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“徐浪𠳒呐有情</p>
+      <p class="nom">遣𠊚吏𢖵勾平原君”</p>
+      <p class="quocngu">Từ rằng: "Lời nói hữu tình,</p>
+      <p class="quocngu">Khiến người lại nhớ câu Bình Nguyên Quân.</p>
+      <p class="author"><i>(Dòng 2191-2192) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,30 +25,37 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- __________________________________________
-/ “Difficult situations create exploitable \
-| opportunities for those strong enough to |
-| persevere.”                              |
-|                                          |
-\  -- Chad Bowen                           /
- ------------------------------------------
+ ____________________________________________
+/ “You look at me with them eyes of yers, an \
+| I look at yer lips... an all I can think   |
+| about is what it'ud be like to kiss you.”  |
+|                                            |
+\  -- Moira Young                            /
+ --------------------------------------------
   \
-   \
-    \            ________
-             .:          :｀丶
-           /.:   ｛ :｜､  .: .:＼
-          /   |.: /\.:|ﾉ＼.} .: :.
-         .: .:/\乂  ＼ｨ=ミV.:}.: |
-         |.:\/ ｨ=ﾐ    ﾋソ｝V:|.:｜
-         |.:ﾊ{ ﾋソ '    ''｜:|ヽ｜
-         |.: ﾊ''          ｜:ﾉノ:＼
-        丿.:|人    ⌒ヽ    ｲ::\/ ￣
-    /^^ﾍ  \/Vv:＞=rr::rr＜vV\/
-  ｛   ﾉ    ノ   \/ヌ\／ ＼
-    ＼  ＼,く  }   |:|   V ＼
-      ＼     >ィ   |:|   ｝  ﾉ
-        ＼／  ﾉ    |:|   }-く ＼
-             /      V     \  ＼  ＼ 
+   \                _, _ ,､
+    \          , - ´      `--、
+             ノ               丶
+           ／                  `､_
+         ,´                        、
+        ,'                          丶
+       ﾉ                             ヽ
+    ＿;＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿',＿
+    ヽ三三三三三三三三三三三三三三三三三ﾉ
+      ヽ                              /
+       ヽ三三三三三三三三三三三三三三/
+         ＼                        ／
+           ＼三三三三三三三三三三／
+             `＜              ＞´
+               ｀丁三三三三丁´
+     ＿          ｀ ｰ----‐ ´
+  ／::/＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿_
+（;;;ﾌ ｰ─----＝＝ === ニニニ 二二二三三三｣
+
+         ＿|＿ ＼  ＿ｌ＿＼  _＿|＿_ヽヽ
+          _|＿       ｜ヽ     __|
+        ／ |  ヽ     ﾉ  │   (__|
+        ＼ノ  ノ    ﾉ ヽﾉ     _ノ 
 ```
 <!-- END_QUOTE -->
 
