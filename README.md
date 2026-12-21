@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“徐浪𠳒呐有情</p>
-      <p class="nom">遣𠊚吏𢖵勾平原君”</p>
-      <p class="quocngu">Từ rằng: "Lời nói hữu tình,</p>
-      <p class="quocngu">Khiến người lại nhớ câu Bình Nguyên Quân.</p>
-      <p class="author"><i>(Dòng 2191-2192) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“牢朱骨肉院全</p>
+      <p class="nom">𥪝欺遇變從權别牢”</p>
+      <p class="quocngu">Sao cho cốt nhục vẹn tuyền,</p>
+      <p class="quocngu">Trong khi ngộ biến tòng quyền biết sao</p>
+      <p class="author"><i>(Dòng 599-600) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,37 +25,20 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________________
-/ “You look at me with them eyes of yers, an \
-| I look at yer lips... an all I can think   |
-| about is what it'ud be like to kiss you.”  |
-|                                            |
-\  -- Moira Young                            /
- --------------------------------------------
+ ___________________________________________
+/ “Maturity turns out to be a question you  \
+| can never answer with confidence, despite |
+| advanced age and wage.”                   |
+|                                           |
+\  -- Brian Doyle                           /
+ -------------------------------------------
   \
-   \                _, _ ,､
-    \          , - ´      `--、
-             ノ               丶
-           ／                  `､_
-         ,´                        、
-        ,'                          丶
-       ﾉ                             ヽ
-    ＿;＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿',＿
-    ヽ三三三三三三三三三三三三三三三三三ﾉ
-      ヽ                              /
-       ヽ三三三三三三三三三三三三三三/
-         ＼                        ／
-           ＼三三三三三三三三三三／
-             `＜              ＞´
-               ｀丁三三三三丁´
-     ＿          ｀ ｰ----‐ ´
-  ／::/＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿_
-（;;;ﾌ ｰ─----＝＝ === ニニニ 二二二三三三｣
+   \
 
-         ＿|＿ ＼  ＿ｌ＿＼  _＿|＿_ヽヽ
-          _|＿       ｜ヽ     __|
-        ／ |  ヽ     ﾉ  │   (__|
-        ＼ノ  ノ    ﾉ ヽﾉ     _ノ 
+     [-]
+     (+)=C
+     | |
+     OOO
 ```
 <!-- END_QUOTE -->
 
