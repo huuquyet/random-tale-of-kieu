@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“牢朱骨肉院全</p>
-      <p class="nom">𥪝欺遇變從權别牢”</p>
-      <p class="quocngu">Sao cho cốt nhục vẹn tuyền,</p>
-      <p class="quocngu">Trong khi ngộ biến tòng quyền biết sao</p>
-      <p class="author"><i>(Dòng 599-600) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“秩𠊚群𡭧𧵑信</p>
+      <p class="nom">泛彈貝𬌓香願𣈜𠸗”</p>
+      <p class="quocngu">Mất người còn chút của tin,</p>
+      <p class="quocngu">Phím đàn với tấm hương nguyền ngày xưa.</p>
+      <p class="author"><i>(Dòng 739-740) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,20 +25,19 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ___________________________________________
-/ “Maturity turns out to be a question you  \
-| can never answer with confidence, despite |
-| advanced age and wage.”                   |
-|                                           |
-\  -- Brian Doyle                           /
- -------------------------------------------
-  \
-   \
-
-     [-]
-     (+)=C
-     | |
-     OOO
+ ________________________________________
+/ “The purpose of living is living for a \
+| purpose.”                              |
+|                                        |
+\  -- Ray Price Billy                    /
+ ----------------------------------------
+     \
+      \
+          oO)-.                       .-(Oo
+         /__  _\                     /_  __\
+         \  \(  |     ()~()         |  )/  /
+          \__|\ |    (-___-)        | /|__/
+          '  '--'    ==`-'==        '--'  '
 ```
 <!-- END_QUOTE -->
 
