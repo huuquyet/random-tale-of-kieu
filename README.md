@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“秩𠊚群𡭧𧵑信</p>
-      <p class="nom">泛彈貝𬌓香願𣈜𠸗”</p>
-      <p class="quocngu">Mất người còn chút của tin,</p>
-      <p class="quocngu">Phím đàn với tấm hương nguyền ngày xưa.</p>
-      <p class="author"><i>(Dòng 739-740) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“擬𠁀𦓡喭朱𠁀</p>
+      <p class="nom">才情之𡗋朱𡗶坦慳”</p>
+      <p class="quocngu">Nghĩ đời mà ngán cho đời,</p>
+      <p class="quocngu">Tài tình chi lắm cho trời đất ghen!</p>
+      <p class="author"><i>(Dòng 2153-2154) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,19 +25,25 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ________________________________________
-/ “The purpose of living is living for a \
-| purpose.”                              |
-|                                        |
-\  -- Ray Price Billy                    /
- ----------------------------------------
-     \
-      \
-          oO)-.                       .-(Oo
-         /__  _\                     /_  __\
-         \  \(  |     ()~()         |  )/  /
-          \__|\ |    (-___-)        | /|__/
-          '  '--'    ==`-'==        '--'  '
+ ________________________________
+/ “The earth laughs in flowers.” \
+|                                |
+\  -- Ralph Waldo Emerson        /
+ --------------------------------
+       \  
+        \
+         \
+          \
+          |\___/|
+         =) oYo (=            
+          \  ^  /
+           )=*=(       
+          /     \
+          |     |
+         /| | | |\
+         \| | |_|/\
+         //_// ___/
+             \_) 
 ```
 <!-- END_QUOTE -->
 
