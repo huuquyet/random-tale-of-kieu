@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“擬𠁀𦓡喭朱𠁀</p>
-      <p class="nom">才情之𡗋朱𡗶坦慳”</p>
-      <p class="quocngu">Nghĩ đời mà ngán cho đời,</p>
-      <p class="quocngu">Tài tình chi lắm cho trời đất ghen!</p>
-      <p class="author"><i>(Dòng 2153-2154) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“呐󰢔結𩯀車絲</p>
+      <p class="nom">㐌𢞂奇𦛌吏洳奇𠁀”</p>
+      <p class="quocngu">Nói chi kết tóc xe tơ,</p>
+      <p class="quocngu">Đã buồn cả ruột lại dơ cả đời!"</p>
+      <p class="author"><i>(Dòng 3111-3112) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,25 +25,16 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ________________________________
-/ “The earth laughs in flowers.” \
-|                                |
-\  -- Ralph Waldo Emerson        /
- --------------------------------
-       \  
-        \
-         \
-          \
-          |\___/|
-         =) oYo (=            
-          \  ^  /
-           )=*=(       
-          /     \
-          |     |
-         /| | | |\
-         \| | |_|/\
-         //_// ___/
-             \_) 
+ ________________________________________
+/ “Storms make trees take deeper roots.” \
+|                                        |
+\  -- Dolly Parton                       /
+ ----------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||--WWW |
+                ||     ||
 ```
 <!-- END_QUOTE -->
 
