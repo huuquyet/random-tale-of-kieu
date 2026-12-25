@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“呐󰢔結𩯀車絲</p>
-      <p class="nom">㐌𢞂奇𦛌吏洳奇𠁀”</p>
-      <p class="quocngu">Nói chi kết tóc xe tơ,</p>
-      <p class="quocngu">Đã buồn cả ruột lại dơ cả đời!"</p>
-      <p class="author"><i>(Dòng 3111-3112) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“催群之女麻蒙</p>
+      <p class="nom">𠁀𠊚催世羅衝󰜋𠁀”</p>
+      <p class="quocngu">Thôi còn chi nữa mà mong,</p>
+      <p class="quocngu">Đời người thôi thế là xong một đời."</p>
+      <p class="author"><i>(Dòng 855-856) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,16 +25,19 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ________________________________________
-/ “Storms make trees take deeper roots.” \
-|                                        |
-\  -- Dolly Parton                       /
- ----------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||--WWW |
-                ||     ||
+ _______________________________________
+/ “A halo is a cock ring for the soul.” \
+|                                       |
+\  -- Corey DuFour                      /
+ ---------------------------------------
+  \
+   \   --木--
+       ／｜＼
+     ／  ｜  ＼
+  --木-- ｜ --木--
+  ／｜＼    ／｜＼
+／  ｜　＼／  ｜  ＼
+    ｜        ｜
 ```
 <!-- END_QUOTE -->
 
