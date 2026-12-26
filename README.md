@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“催群之女麻蒙</p>
-      <p class="nom">𠁀𠊚催世羅衝󰜋𠁀”</p>
-      <p class="quocngu">Thôi còn chi nữa mà mong,</p>
-      <p class="quocngu">Đời người thôi thế là xong một đời."</p>
-      <p class="author"><i>(Dòng 855-856) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“牢朱𨷈𨤮󰜋茹</p>
+      <p class="nom">朱𠊚𧡊󰘚羅些甘𢚸”</p>
+      <p class="quocngu">Sao cho muôn dặm một nhà,</p>
+      <p class="quocngu">Cho người thấy mặt là ta cam lòng."</p>
+      <p class="author"><i>(Dòng 2435-2436) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,19 +25,34 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- _______________________________________
-/ “A halo is a cock ring for the soul.” \
-|                                       |
-\  -- Corey DuFour                      /
- ---------------------------------------
-  \
-   \   --木--
-       ／｜＼
-     ／  ｜  ＼
-  --木-- ｜ --木--
-  ／｜＼    ／｜＼
-／  ｜　＼／  ｜  ＼
-    ｜        ｜
+ ___________________________________________
+/ “Our plans miscarry because they have no  \
+| aim. When a man does not know what harbor |
+| he is making for no wind is the right     |
+| wind.”                                    |
+|                                           |
+\  -- Marcus Annaeus Seneca                 /
+ -------------------------------------------
+           \
+            \
+                           _.. .:-―-:. .._
+                      .: .: .: .: .: .: .: .: .: 
+                   ／ .: .: .: .: .: .: .: .: .: .＼
+                 ,'         ,!    ∧           : .: ヽ
+                /, .:: :｜./ |.:./ヽ.:iﾍ.: .: .: .: ::.
+               ,''|.:: .人/--|':/  ヽ:| ､＿.: : .: .::|
+                  |.:: ｲ  ,,=､ﾚ        ゞ=ﾐ､.:|..: .: :|
+                  |.:: ｜{{    }}     {{    }}八.: .: :|
+                 /.: : /  ゛= "        ゛= "    ;.:r ､:|
+                /,.ｲ.:〈                     ,, //' ｝:|
+               '  ヽ:: ゝ、        ｰ--┐       //  ノ::.
+                    ヾ::.､＞ .    ヽ _ﾉ    ..  ＜¨ｨ.:}~＼
+                      `゜ヾ/｀>了、.    v 〔:／|:/  レ'
+                        _ . -/: ,K:::>､/: :ﾄ._
+                       |: :く_.:|/:〈 /: :}: /~ヽ
+              r「「「ｈ,>:|: <: |'::ｿ::<¨.:n｢「「!､
+              ゝ＿_ﾉ /: : |::ヽ |::/: ／: :.ﾍ＿_ノ｝
+               | ￣ |,': :/: : ヽ:' ／ : :.:| ￣ |:}
 ```
 <!-- END_QUOTE -->
 
