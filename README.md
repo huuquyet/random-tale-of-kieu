@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“牢朱𨷈𨤮󰜋茹</p>
-      <p class="nom">朱𠊚𧡊󰘚羅些甘𢚸”</p>
-      <p class="quocngu">Sao cho muôn dặm một nhà,</p>
-      <p class="quocngu">Cho người thấy mặt là ta cam lòng."</p>
-      <p class="author"><i>(Dòng 2435-2436) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“群之羅梗花殘</p>
+      <p class="nom">絲𢚸㐌𢴑𦀊彈小憐”</p>
+      <p class="quocngu">Còn chi là cánh hoa tàn,</p>
+      <p class="quocngu">Tơ lòng đã dứt dây đàn Tiểu Lân.</p>
+      <p class="author"><i>(Dòng 2585-2586) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,34 +25,21 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ___________________________________________
-/ “Our plans miscarry because they have no  \
-| aim. When a man does not know what harbor |
-| he is making for no wind is the right     |
-| wind.”                                    |
-|                                           |
-\  -- Marcus Annaeus Seneca                 /
- -------------------------------------------
-           \
-            \
-                           _.. .:-―-:. .._
-                      .: .: .: .: .: .: .: .: .: 
-                   ／ .: .: .: .: .: .: .: .: .: .＼
-                 ,'         ,!    ∧           : .: ヽ
-                /, .:: :｜./ |.:./ヽ.:iﾍ.: .: .: .: ::.
-               ,''|.:: .人/--|':/  ヽ:| ､＿.: : .: .::|
-                  |.:: ｲ  ,,=､ﾚ        ゞ=ﾐ､.:|..: .: :|
-                  |.:: ｜{{    }}     {{    }}八.: .: :|
-                 /.: : /  ゛= "        ゛= "    ;.:r ､:|
-                /,.ｲ.:〈                     ,, //' ｝:|
-               '  ヽ:: ゝ、        ｰ--┐       //  ノ::.
-                    ヾ::.､＞ .    ヽ _ﾉ    ..  ＜¨ｨ.:}~＼
-                      `゜ヾ/｀>了、.    v 〔:／|:/  レ'
-                        _ . -/: ,K:::>､/: :ﾄ._
-                       |: :く_.:|/:〈 /: :}: /~ヽ
-              r「「「ｈ,>:|: <: |'::ｿ::<¨.:n｢「「!､
-              ゝ＿_ﾉ /: : |::ヽ |::/: ／: :.ﾍ＿_ノ｝
-               | ￣ |,': :/: : ヽ:' ／ : :.:| ￣ |:}
+ _____________________________________________
+/ “Self is found in knowledge, devotion and   \
+| concentration, in integrity, purity,        |
+| moderation, self-control and intelligence.” |
+|                                             |
+\  -- Gian Kumar                              /
+ ---------------------------------------------
+        \
+         \
+          )__(
+         '|oo|'________/
+          |__|         |
+             ||"""""""||
+             ||       ||
+
 ```
 <!-- END_QUOTE -->
 
