@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“嘆喂色渃香𡗶</p>
-      <p class="nom">惜朱兜俸落類典低”</p>
-      <p class="quocngu">Than ôi! Sắc nước hương trời,</p>
-      <p class="quocngu">Tiếc cho đâu bỗng lạc loài đến đây?</p>
-      <p class="author"><i>(Dòng 1065-1066) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“󰜋羅據法加刑</p>
+      <p class="nom">𠄩羅吏據樓撑付衛”</p>
+      <p class="quocngu">"Một là cứ phép gia hình,</p>
+      <p class="quocngu">Hai là lại cứ lầu xanh phó về!"</p>
+      <p class="author"><i>(Dòng 1419-1420) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,26 +25,25 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- _____________________________________________
-/ “Ron's eyebrows rose so high that they were \
-| in danger of disappearing into his hair.”   |
-|                                             |
-\  -- J.K. Rowling                            /
- ---------------------------------------------
- \
+ _____________________________________
+/ “Sometimes being indifferent solves \
+| everything.”                        |
+|                                     |
+\  -- Marty Rubin                     /
+ -------------------------------------
   \
-    .::.
-    _::_
-  _/____\_
-  \      /
-   \____/
-   (____)
-    |  |
-    |__|
-   /    \
-  (______)
- (________)
- /________\
+   \                       _
+                          / )      
+                         / /       
+      //|                \ \       
+   .-`^ \   .-`````-.     \ \      
+ o` {|}  \_/         \    / /      
+ '--,  _ //   .---.   \  / /       
+   ^^^` )/  ,/     \   \/ /        
+        (  /)      /\/   /         
+        / / (     / (   /          
+    ___/ /) (  __/ __\ (           
+   (((__)((__)((__(((___)          
 ```
 <!-- END_QUOTE -->
 
