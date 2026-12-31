@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“猪如𥒥凭如銅</p>
-      <p class="nom">埃𢯦朱轉埃󰢱朱移”</p>
-      <p class="quocngu">Trơ như đá, vững như đồng,</p>
-      <p class="quocngu">Ai lay cho chuyển, ai rung cho rời.</p>
-      <p class="author"><i>(Dòng 2521-2522) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“𬟥湯卒󰜋𣈜偷</p>
+      <p class="nom">職僊𦖑㐌油油𣃣散”</p>
+      <p class="quocngu">Thuốc thang suốt một ngày thâu,</p>
+      <p class="quocngu">Giấc tiên nghe đã dàu dàu vừa tan.</p>
+      <p class="author"><i>(Dòng 1001-1002) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,40 +25,17 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________________
-/ “I am convinced that, despite what you     \
-| think of Obama, I don't think Obama has a  |
-| person-to-person connection with people. I |
-| think people love him because of his race  |
-| and feel sorry for him, object of          |
-| sympathy. I think people feel he's a       |
-| victim, he portrays himself as a victim of |
-| America; he gets sympathy that way.”       |
-|                                            |
-\  -- Rush Limbaugh                          /
- --------------------------------------------
+ ____________________________________
+/ “Base souls have no faith in great \
+| individuals.”                      |
+|                                    |
+\  -- Jean-Jacques Rousseau          /
+ ------------------------------------
+  \
    \
-    \
-  
-            . .: ───:. .
-         .／.: .: .: .: .: ヽ
-        .:   .:l.:   .: .: .:.
-        |.l:..ﾊ.ハ..|ヽ.ﾄ､:: |
-        |:l.:/ヽ､_ヽ|_ノV:.:.|
-        |:lﾊ.  {j    {j  |:ヽl
-        ﾉ:l} ''        ''|:ノヽ／ )
-        ヽﾍ:ヽ.､ r---､  ｨﾉ ┬' `／
-     γ::ヽ  ｀^Y`TﾇΤ` {__├'`'
-     ｀‐< ＼_ ハ |:|  Y
-          ヽ_>､|  |:|／|
-               /   V   l
-             〈        〉
-           〈:｀-:';`-´:〉
-            .>-:ｧ─--‐r-:ｨ
-            /  /     |  |
-           /  /      |  |
-          /-,/       |--|
-         に7         |二|
+
+      ^(;,;)^
+
 ```
 <!-- END_QUOTE -->
 
