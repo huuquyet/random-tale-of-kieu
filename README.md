@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“𬟥湯卒󰜋𣈜偷</p>
-      <p class="nom">職僊𦖑㐌油油𣃣散”</p>
-      <p class="quocngu">Thuốc thang suốt một ngày thâu,</p>
-      <p class="quocngu">Giấc tiên nghe đã dàu dàu vừa tan.</p>
-      <p class="author"><i>(Dòng 1001-1002) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“重逢油禍固欺</p>
+      <p class="nom">身尼催固群之麻蒙”</p>
+      <p class="quocngu">Trùng phùng dù hoạ có khi,</p>
+      <p class="quocngu">Thân này thôi có còn gì mà mong.</p>
+      <p class="author"><i>(Dòng 795-796) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,17 +25,27 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- ____________________________________
-/ “Base souls have no faith in great \
-| individuals.”                      |
-|                                    |
-\  -- Jean-Jacques Rousseau          /
- ------------------------------------
-  \
-   \
-
-      ^(;,;)^
-
+ _________________________________________
+/ “Do not scream, when a child breaks a   \
+| glass, only touch the shoulder, and say |
+| gracious words; do not worry!”          |
+|                                         |
+\  -- Lailah Gifty Akita                  /
+ -----------------------------------------
+    \
+     \
+      \
+  ___       _____     ___
+ /   \     /    /|   /   \
+|     |   /    / |  |     |
+|     |  /____/  |  |     |     
+|     |  |    |  |  |     |
+|     |  | {} | /   |     |
+|     |  |____|/    |     |
+|     |    |==|     |     |
+|      \___________/      |
+|                         |
+|                         |
 ```
 <!-- END_QUOTE -->
 
