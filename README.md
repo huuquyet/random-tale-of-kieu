@@ -7,11 +7,11 @@ Những câu thơ ngẫu nhiên trong Truyện Kiều - Nguyễn Du ([bản Kinh
 
 <div align="center">
 <!-- START_KIEU -->
-      <p class="nom">“重逢油禍固欺</p>
-      <p class="nom">身尼催固群之麻蒙”</p>
-      <p class="quocngu">Trùng phùng dù hoạ có khi,</p>
-      <p class="quocngu">Thân này thôi có còn gì mà mong.</p>
-      <p class="author"><i>(Dòng 795-796) Truyện Kiều</i> -- Nguyễn Du</p>
+      <p class="nom">“󰣚浪量奇包容</p>
+      <p class="nom">晉陽特𧡊𠖤𧍰固畨”</p>
+      <p class="quocngu">Thưa rằng: "Lượng cả bao dong,</p>
+      <p class="quocngu">Tấn Dương được thấy bay rồng có phen.</p>
+      <p class="author"><i>(Dòng 2195-2196) Truyện Kiều</i> -- Nguyễn Du</p>
 <!-- END_KIEU -->
 </div>
 
@@ -25,27 +25,27 @@ SVG:
 
 <!-- START_QUOTE -->
 ```rust
- _________________________________________
-/ “Do not scream, when a child breaks a   \
-| glass, only touch the shoulder, and say |
-| gracious words; do not worry!”          |
-|                                         |
-\  -- Lailah Gifty Akita                  /
- -----------------------------------------
-    \
-     \
-      \
-  ___       _____     ___
- /   \     /    /|   /   \
-|     |   /    / |  |     |
-|     |  /____/  |  |     |     
-|     |  |    |  |  |     |
-|     |  | {} | /   |     |
-|     |  |____|/    |     |
-|     |    |==|     |     |
-|      \___________/      |
-|                         |
-|                         |
+ _____________________________________________
+/ “In a justly ordereduniverse, where loss of \
+| equipoise would mean total destruction,     |
+| individual responsibility must be           |
+| absolute.”                                  |
+|                                             |
+\  -- James Allen                             /
+ ---------------------------------------------
+  \
+   \                       _
+                          / )      
+                         / /       
+      //|                \ \       
+   .-`^ \   .-`````-.     \ \      
+ o` {|}  \_/         \    / /      
+ '--,  _ //   .---.   \  / /       
+   ^^^` )/  ,/     \   \/ /        
+        (  /)      /\/   /         
+        / / (     / (   /          
+    ___/ /) (  __/ __\ (           
+   (((__)((__)((__(((___)          
 ```
 <!-- END_QUOTE -->
 
